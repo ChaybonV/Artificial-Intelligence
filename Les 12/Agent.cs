@@ -1,7 +1,7 @@
 // Les 12 – AI-agents (cursus H12, p. 92-98)
 // STARTCODE – vul blok 1, 2 en 3 aan. Test telkens met Program.cs.
 // Een agent zonder taalmodel: alles wat een LLM normaal 'beslist', doen we hier met cosine similarity.
-// Zo zie je wat er achter de schermen gebeurt... De echte agent met een LLM toont de docent in de demo.
+// Zo zie je wat er achter de schermen gebeurt. De echte agent met een LLM toont de docent in de demo.
 
 public record Tool(string Naam, string Beschrijving);
 
